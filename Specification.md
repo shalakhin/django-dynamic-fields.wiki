@@ -56,7 +56,7 @@ admin.site.register(BookAdmin, Book)
             "name": "publisher",
             "type": "CharField",
             "value": "some text here",
-            "max_length": ...
+            "max_length": 255
         },
     ]
 }
