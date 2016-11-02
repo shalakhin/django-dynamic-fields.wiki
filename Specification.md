@@ -10,7 +10,7 @@ Django [JSONField](https://docs.djangoproject.com/en/1.10/ref/contrib/postgres/f
 
 **models.py**
 
-```
+```python
 from django.db import models
 from django.contrib.postgres.fields import JSONField
 
@@ -22,7 +22,7 @@ class Book(models.Model):
 
 **forms.py**
 
-```
+```python
 from dynamic import forms
 
 
@@ -35,7 +35,7 @@ class BookForm(forms.ModelForm):
 
 **admin.py** - here we should do the whole magic on storing dynamic fields and displaying them in the admin
 
-```
+```python
 from django.contrib import admin
 from dynamic.admin import DynamicModelAdmin
 from books.models import Book
