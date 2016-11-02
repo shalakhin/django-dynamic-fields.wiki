@@ -33,7 +33,7 @@ class BookForm(forms.ModelForm):
         model = Book
 ```
 
-**admin.py** - here we should do the whole magic on storing dynamic fields and displaying them in the admin
+**admin.py**
 
 ```python
 from django.contrib import admin
@@ -45,4 +45,19 @@ class BookAdmin(DynamicModelAdmin):
 
 
 admin.site.register(BookAdmin, Book)
+```
+
+# Data structure for the JSONField
+
+```json
+{
+    "fields": [
+        {
+            "name": "publisher",
+            "type": "CharField",
+            "value": "some text here",
+            "max_length": ...
+        },
+    ]
+}
 ```
